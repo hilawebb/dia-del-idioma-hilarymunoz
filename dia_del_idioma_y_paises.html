@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Día del Idioma y Países del Mundo</title>
+  <style>
+    *{box-sizing:border-box}
+    body{
+      font-family:Arial,sans-serif;
+      margin:0;
+      background:linear-gradient(135deg,#fff,#f8d7ff,#e9d5ff);
+      color:#4b2354;
+      scroll-behavior:smooth
+    }
+    header{
+      background:linear-gradient(90deg,#f9d5e5,#e9d5ff,#ffffff);
+      padding:40px;
+      text-align:center;
+      box-shadow:0 4px 15px rgba(0,0,0,.1)
+    }
+    header h1{font-size:40px;margin:0}
+    nav{
+      position:sticky;
+      top:0;
+      background:#e9d5ff;
+      padding:15px;
+      box-shadow:0 2px 10px rgba(0,0,0,.08);
+      z-index:1000
+    }
+    nav ul{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      list-style:none;
+      margin:0;
+      padding:0;
+      flex-wrap:wrap
+    }
+    nav a{
+      text-decoration:none;
+      color:#6b21a8;
+      font-weight:bold;
+      padding:10px 18px;
+      border-radius:25px;
+      transition:.3s
+    }
+    nav a:hover{
+      background:#f9d5e5;
+      transform:scale(1.05)
+    }
+    .container{
+      max-width:1200px;
+      margin:auto;
+      padding:20px
+    }
+    .card{
+      background:white;
+      border-radius:24px;
+      padding:25px;
+      margin:30px 0;
+      box-shadow:0 10px 25px rgba(0,0,0,.08)
+    }
+    .country-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px
+    }
+    .country-card{
+      background:linear-gradient(135deg,#fff,#fdf2f8,#f3e8ff);
+      border-radius:22px;
+      padding:20px;
+      box-shadow:0 8px 18px rgba(0,0,0,.08)
+    }
+    img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:18px;
+      margin:15px 0;
+      box-shadow:0 6px 15px rgba(0,0,0,.12)
+    }
+    h2,h3{
+      text-align:center;
+      color:#7e22ce
+    }
+    button{
+      background:#f9d5e5;
+      border:none;
+      padding:12px 18px;
+      border-radius:18px;
+      color:#6b21a8;
+      font-weight:bold;
+      cursor:pointer
+    }
+    .extra{
+      display:none;
+      margin-top:10px
+    }
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#e9d5ff;
+      margin-top:30px;
+      font-weight:bold
+    }
+  </style>
+
+  <script>
+    function toggleInfo(id){
+      const box=document.getElementById(id);
+      box.style.display=box.style.display==='block'?'none':'block';
+    }
+  </script>
+</head>
+<body>
+
+<header>
+  <h1>Día del Idioma y Países del Mundo</h1>
+  <p>Proyecto interactivo nivel profesional con cultura, educación, gastronomía y escritores</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#idioma">Día del Idioma</a></li>
+    <li><a href="#paises">Países</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <section id="idioma" class="card">
+    <h2>Día del Idioma</h2>
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80">
+    <p>
+      El Día del Idioma se celebra cada 23 de abril en honor a Miguel de Cervantes,
+      autor de <i>Don Quijote de la Mancha</i>.
+    </p>
+
+    <button onclick="toggleInfo('infoIdioma')">Ver más información</button>
+
+    <div class="extra" id="infoIdioma">
+      <p>
+        El idioma español es una de las lenguas más habladas del mundo
+        y es fundamental para preservar la identidad cultural.
+      </p>
+    </div>
+  </section>
+
+  <section id="paises">
+    <h2>Países del Mundo</h2>
+
+    <div class="country-grid">
+
+      <div class="country-card">
+        <h3>Japón</h3>
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80">
+        <p>Anime, sushi, tecnología avanzada y excelente educación.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>Estados Unidos</h3>
+        <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=900&q=80">
+        <p>Diversidad cultural, universidades prestigiosas e innovación.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>Brasil</h3>
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=900&q=80">
+        <p>Carnaval, samba, fútbol y gastronomía tropical.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>Colombia</h3>
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80">
+        <p>Caño Cristales, cultura, música y gastronomía típica.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>Argentina</h3>
+        <img src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=900&q=80">
+        <p>Tango, asado y literatura.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>España</h3>
+        <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=900&q=80">
+        <p>Historia, flamenco y paella.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>Finlandia</h3>
+        <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=900&q=80">
+        <p>Auroras boreales, naturaleza y excelente educación.</p>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  Proyecto escolar diseñado nivel experto ✨
+  <br>
+  <strong>Creado por: Hilary Muñoz</strong>
+  <br><br>
+
+  <label>Califica la página (1 a 10): </label>
+  <input type="range" id="calificacion" min="1" max="10" value="5"
+    oninput="document.getElementById('valorCalificacion').innerText=this.value">
+
+  <span id="valorCalificacion">5</span>/10
+
+  <br><br>
+
+  <button onclick="alert('¡Gracias por tu calificación! 🌸')">
+    Enviar calificación
+  </button>
+</footer>
+
+</body>
+</html>
